@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تقييم التطبيق</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>تقييم التطبيق</h1>
+  </header>
+
+  <main class="rating-container">
+    <p>هل أنت راض عن التطبيق؟</p>
+    <div class="btn-container">
+      <button class="btn" id="yes-btn">نعم ✅</button>
+      <button class="btn" id="no-btn">لا ❌</button>
+    </div>
+    <p id="rating-message"></p>
+    <div class="btn-container">
+      <a href="video.html" class="btn">الانتقال إلى الفيديو التعريفي</a>
+    </div>
+  </main>
+
+  <audio id="clap-sound" src="Applause-3-chosic.com_-1(chosic.com).mp3"></audio>
+
+  <script>
+    const yesBtn = document.getElementById('yes-btn');
+    const noBtn = document.getElementById('no-btn');
+    const message = document.getElementById('rating-message');
+    const clapSound = document.getElementById('clap-sound');
+
+    yesBtn.addEventListener('click', () => {
+      clapSound.play();
+      message.textContent = 'شكراً لدعمك ❤️';
+    });
+
+    noBtn.addEventListener('click', () => {
+      message.textContent = 'سنحاول تحسين التطبيق في المستقبل';
+    });
+  </script>
+</body>
+</html>
